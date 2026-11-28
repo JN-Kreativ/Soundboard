@@ -35,4 +35,4 @@ Die App wurde nach Vorgaben von JN-Kreativ mit Unterstützung von ChatGPT (OpenA
 
 ## Lizenz
 
-Noch nicht festgelegt.
+[MIT-Lizenz](LICENSE) · Copyright (c) 2026 JN-Kreativ.
