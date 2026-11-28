@@ -1,5 +1,7 @@
 # Soundboard
 
+Aktuelle Entwicklungsversion: **1.0.1**.
+
 Android Soundboard mit Bluetooth-Audioausgabe.
 
 A minimal Android soundboard with two configurable MP3 buttons, Bluetooth audio routing and volume controls.
