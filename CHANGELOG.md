@@ -17,7 +17,7 @@
 
 ## Version 1.0.0 (Erstversion)
 
-- Minimalistisches Soundboard für Android.
+- Minimalistisches Quiz-Soundboard für Android.
 - RICHTIG-, FALSCH- und STOP-Button.
 - Individuell auswählbare MP3-Dateien.
 - Bluetooth-Ausgabe mit Verbindungsprüfung.
